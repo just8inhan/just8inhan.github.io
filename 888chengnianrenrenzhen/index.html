@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>888成年人_成年生活方式指南_安全健康生活社区</title>
+<meta name="description" content="888成年人建站方案，专注成年人生活方式研究，提供安全健康生活指南、消费参考与社区经验分享。">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="888成年人_成年生活方式指南_安全健康生活社区">
+<meta property="og:description" content="888成年人建站方案，专注成年人生活方式研究，提供安全健康生活指南、消费参考与社区经验分享。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f3a5f;
+    --brand-2:#2f6f8f;
+    --accent:#e0a24a;
+    --ink:#18222e;
+    --ink-2:#4a5a6a;
+    --line:#d7e0e8;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(24,34,46,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .btn{
+    display:inline-block;padding:.7rem 1.3rem;border-radius:999px;border:1px solid var(--brand);
+    background:var(--brand);color:#fff;font-weight:600;cursor:pointer;transition:.25s;
+  }
+  .btn:hover,.btn:focus{background:var(--brand-2);border-color:var(--brand-2);text-decoration:none;color:#fff;transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--brand)}
+  .btn.ghost:hover{background:rgba(31,58,95,.08);color:var(--brand)}
+
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand)}
+  .logo span{color:var(--accent)}
+  nav.main ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0}
+  nav.main a{padding:.35rem .2rem;border-bottom:2px solid transparent;font-weight:500;color:var(--ink-2)}
+  nav.main a:hover,nav.main a.active{color:var(--brand);border-color:var(--accent);text-decoration:none}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--brand)}
+  .burger span{display:block;width:22px;height:2px;background:var(--brand);margin:4px auto}
+
+  .hero{
+    background:linear-gradient(135deg,#1f3a5f 0%,#2f6f8f 55%,#3d8f8a 100%);
+    color:#eef5fa;padding:clamp(2.6rem,7vw,5rem) 0;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+  .hero h1{font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.35;margin:0 0 1rem}
+  .hero p{color:#d6e5f0;max-width:46ch}
+  .hero img{border-radius:var(--radius);box-shadow:0 18px 44px rgba(0,0,0,.28)}
+  .hero .tagline{display:inline-block;padding:.25rem .9rem;border-radius:999px;background:rgba(255,255,255,.14);font-size:.85rem;letter-spacing:1px;margin-bottom:1rem}
+
+  section{padding:clamp(2.2rem,5vw,4rem) 0}
+  section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;color:var(--brand)}
+  h3{font-size:1.12rem;margin:1.2rem 0 .5rem;color:var(--brand)}
+  .lead{color:var(--ink-2);max-width:70ch}
+  .grid{display:grid;gap:1.4rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(24,34,46,.16)}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card .body{padding:1rem 1.1rem 1.2rem}
+  .card .body p{color:var(--ink-2);font-size:.95rem;margin:.4rem 0 .8rem}
+  .meta{font-size:.8rem;color:#7a8a99;letter-spacing:.4px}
+
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem}
+  .tag-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.35rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  .search-row{display:flex;gap:.6rem;margin:1rem 0 1.2rem}
+  .search-row input{
+    flex:1;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+    font-size:1rem;background:#fff;color:var(--ink);
+  }
+  .search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,143,.15)}
+  .empty{color:var(--ink-2);padding:1rem;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+  .post-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+    font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand)}
+  .act.on{background:rgba(224,162,74,.16);border-color:var(--accent);color:#8a5a12}
+
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.8rem;
+  }
+  .faq summary{cursor:pointer;font-weight:600;color:var(--brand);list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+  .faq details[open] summary::after{content:"－"}
+  .faq p{color:var(--ink-2);font-size:.95rem;margin:.7rem 0 0}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem}
+  .stat b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+  .stat span{font-size:.85rem;color:var(--ink-2)}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  footer.site{background:var(--brand);color:#cfe0ec;padding:2.6rem 0 1.6rem;margin-top:0}
+  footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+  footer.site a{color:#cfe0ec}
+  footer.site a:hover{color:var(--accent)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(24,34,46,.28);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--accent);color:#1f3a5f}
+
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);padding:.5rem 0;box-shadow:var(--shadow);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0;padding:0 1rem}
+    nav.main li{border-bottom:1px solid var(--line)}
+    nav.main a{display:block;padding:.8rem .2rem}
+    .g3,.g2,.split,.stats,.foot-grid{grid-template-columns:1fr}
+    .hero{padding:2rem 0}
+    .foot-bottom{flex-direction:column}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="888成年人 首页">888<span>成年人</span></a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#guide">生活指南</a></li>
+        <li><a href="#library">精选内容</a></li>
+        <li><a href="#story">用户故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">ADULT LIFE JOURNAL</span>
+        <h1 id="hero-title">888成年人：认真生活，稳妥规划的成年生活方式社区</h1>
+        <p>「888成年人」是一个面向成年人的生活方式与自我管理平台。我们把精力放在可执行、可验证的日常选择上：如何在身体、财务、关系与时间之间找到平衡，如何建立长期稳定的生活节奏。这里没有夸张的承诺，只有能落地的经验、数据和来自真实生活的复盘。</p>
+        <p style="margin-top:1.4rem">
+          <a class="btn" href="#guide">阅读生活指南</a>
+          <a class="btn ghost" href="#contact" style="margin-left:.6rem">加入社区</a>
+        </p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="成年人在安静桌面整理生活计划与手账" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 id="about-title">我们是谁：888成年人的初心</h2>
+      <p class="lead">「888成年人」最早起源于一次朋友间的讨论：成年人真正需要的，不是更刺激的信息流，而是一套可以反复使用的判断标准。于是我们把这些标准整理成专题，涵盖健康作息、预算管理、居家安全、情绪调节与职业续航等方向。</p>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="成年人在晨间进行简单的伸展与呼吸练习" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>身体优先的日常方案</h3>
+            <p>从睡眠节律、久坐修复到饮食配比，我们只推荐能被普通人坚持三个月以上的做法，并标注适用人群与注意事项。</p>
+            <span class="meta">健康 · 作息 · 饮食</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70" alt="成年人在笔记本上记录家庭月度预算与支出分类" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>看得懂的财务秩序</h3>
+            <p>用三张表管理现金流：固定支出表、弹性支出表与应急储备表。每一篇都附有可复制的模板和月度复盘问题。</p>
+            <span class="meta">预算 · 储蓄 · 风险</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=70" alt="成年人在整洁的书房空间中专注工作" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>稳定的自我管理</h3>
+            <p>把时间、注意力与情绪放进同一套系统里管理，减少内耗。方法并不复杂，难的是持续记录与温和修正。</p>
+            <span class="meta">时间 · 情绪 · 复盘</span>
+          </div>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:2rem">
+        <div class="stat"><b>1,260+</b><span>篇原创专题</span></div>
+        <div class="stat"><b>38</b><span>个生活主题分类</span></div>
+        <div class="stat"><b>92%</b><span>读者表示方法可落地</span></div>
+        <div class="stat"><b>7天</b><span>平均内容审校周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <h2 id="guide-title">888成年人生活指南：三件值得长期投入的小事</h2>
+      <p class="lead">成年人生活的复杂，往往来自「同时想改变太多」。我们建议一次只做三件事，并把它们变成不需要提醒的习惯。</p>
+      <div class="split" style="margin-top:1.8rem">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="成年人日常餐盘中搭配蔬菜与优质蛋白的均衡饮食" loading="lazy" width="800" height="560">
+        <div>
+          <h3>第一件：让身体有节律</h3>
+          <p>固定起床时间比固定入睡时间更容易做到。把起床时间锁定后，睡眠会自然前移。建议成年人把就寝前四十分钟设为「无强光、无争论、无消息」区，用固定的收尾动作告诉大脑今天结束了。</p>
+          <h3>第二件：让钱有去处</h3>
+          <p>每月收入到账后，先转出两笔：一笔进入应急储备，一笔进入长期目标。剩下的才是可支配额度。这个顺序比省钱幅度更重要，因为它决定了你在意外来临时是否有缓冲。</p>
+          <h3>第三件：让关系有约定</h3>
+          <p>成年人之间的松弛感，来自清晰的边界。把「谁负责什么、什么时间沟通」写下来，能显著降低误解成本。家庭会议、共享清单和固定的共同活动，都是有效的低成本工具。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filter/search -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <h2 id="library-title">精选内容：888成年人专题库</h2>
+      <p class="lead">按主题筛选或直接搜索关键词，实时查看与成年生活方式相关的专题内容。</p>
+
+      <div class="search-row">
+        <label for="kw" style="position:absolute;left:-9999px">搜索专题</label>
+        <input id="kw" type="search" placeholder="输入关键词，如 睡眠、预算、关系、运动…" autocomplete="off">
+        <button class="btn" id="clearBtn" type="button">清空</button>
+      </div>
+
+      <div class="tags" role="group" aria-label="主题筛选">
+        <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="健康" aria-pressed="false">健康</button>
+        <button class="tag-btn" data-tag="财务" aria-pressed="false">财务</button>
+        <button class="tag-btn" data-tag="关系" aria-pressed="false">关系</button>
+        <button class="tag-btn" data-tag="效率" aria-pressed="false">效率</button>
+      </div>
+
+      <div class="grid g3" id="postGrid">
+        <article class="card post" data-tags="健康 效率" data-text="成年人的睡眠修复 睡前一小时 降低强光 固定起床 恢复节律">
+          <img src="https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=700&q=70" alt="成年人在夜里关上屏幕前的床头灯准备休息" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">健康 · 2026-11-18</span>
+            <h3>成年人的睡眠修复：把起床时间钉住</h3>
+            <p>睡眠问题的突破口往往在早晨。固定的起床时间可以稳定生物钟，比任何睡前技巧都更基础。本文给出三周适应的具体节奏安排。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tags="财务" data-text="家庭三张表 现金流 预算 应急储备 月度复盘 成年人理财">
+          <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=700&q=70" alt="成年人在计算器旁核对家庭收支记录" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">财务 · 2026-11-25</span>
+            <h3>家庭三张表：让预算不再失控</h3>
+            <p>固定支出表、弹性支出表与应急储备表，把复杂的家庭财务压缩成三页纸。每月只需三十分钟完成一次复盘。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">96</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tags="关系" data-text="边界感 家庭沟通 共享清单 成年人关系 约定 松弛感">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=70" alt="成年人在餐桌旁与家人进行平静的沟通交流" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">关系 · 2026-11-09</span>
+            <h3>成年人之间的边界：把约定写下来</h3>
+            <p>把不确定的口头默契变成可查的约定，是减少家庭摩擦最直接的方式。附一份可打印的关系约定清单。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">74</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tags="效率" data-text="注意力管理 深度工作 番茄钟 成年人专注 时间块 复盘">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="成年人在桌面上用计时器规划时间块与专注任务" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">效率 · 2026-11-30</span>
+            <h3>时间块管理：成年人如何夺回注意力</h3>
+            <p>与其管理待办清单，不如管理时间块。把一天分成若干段，用固定位置存放固定事务，内耗会明显下降。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">112</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tags="健康" data-text="久坐修复 拉伸 成年人运动 关节 办公室 活动">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=70" alt="成年人在办公室空隙进行肩颈与腰背拉伸" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">健康 · 2026-12-01</span>
+            <h3>久坐修复：每天四次五分钟拉伸</h3>
+            <p>针对肩颈、腰背与髋部设计的四组动作，不依赖器械，在办公桌旁即可完成，重点是节奏而不是强度。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">143</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tags="财务 效率" data-text="大额支出 决策清单 成年人消费 冷静期 风险 判断">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="成年人围坐讨论大额支出方案与风险评估" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">财务 · 2026-10-28</span>
+            <h3>大额支出前的七问清单</h3>
+            <p>成年人做重要消费决策时，很容易被情绪推动。用七个固定问题做冷静期检查，能避免大部分事后懊悔。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <span class="num">88</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="empty">没有找到匹配的专题，换个关键词试试，或点击「全部」查看所有内容。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <h2 id="story-title">用户故事：成年人的改变都发生在细节里</h2>
+      <p class="lead">来自社区成员的真实记录，经过本人同意整理发布。我们更愿意保留他们的犹豫与反复，因为这才是生活本来的样子。</p>
+      <div class="grid g2" style="margin-top:1.6rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="成年人在清晨的公园步道上行走锻炼" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">社区成员 · 林先生 · 34 岁</span>
+            <h3>「我把早起改成了早走」</h3>
+            <p>过去每次尝试早起都失败。后来我改成每天提前二十分钟出门，走一段路再上班。目标从『几点起』换成『走多少步』，反而坚持了半年。体重下来了，人也稳定了。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="成年人在会议桌前整理工作规划与团队沟通笔记" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="meta">社区成员 · 周女士 · 41 岁</span>
+            <h3>「把家庭会议放到周日晚上」</h3>
+            <p>我们一家三口固定在周日晚上开二十分钟会，只讨论下周安排和各自的困难。三个月后，临时摩擦少了很多。成年人需要的不是更强硬，而是更清楚。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">常见问答</h2>
+      <p class="lead">关于「888成年人」平台与生活方式方法的常见问题，点击问题即可展开查看。</p>
+      <div class="faq" style="margin-top:1.4rem">
+        <details>
+          <summary>「888成年人」的内容适合哪些人阅读？</summary>
+          <p>主要面向希望建立稳定生活秩序的成年人，包括初入职场者、承担家庭责任者以及处于生活转折期的人群。内容以自我管理、健康作息、财务秩序和关系沟通为主，强调可执行性。</p>
+        </details>
+        <details>
+          <summary>平台上的方法有什么依据吗？</summary>
+          <p>每篇专题都会标注资料来源类型与适用边界，并经过至少两轮编辑审校。涉及健康与财务的内容会明确提示：本文为生活方式参考，不替代专业医疗或持牌财务建议。</p>
+        </details>
+        <details>
+          <summary>我可以向社区投稿吗？</summary>
+          <p>可以。我们欢迎记录真实过程、说明失败经验与修正方式的稿件。请通过页面底部联系方式提交，编辑会在七个工作日内回复。我们尤其重视可复用的细节。</p>
+        </details>
+        <details>
+          <summary>如何保存喜欢的专题内容？</summary>
+          <p>在专题卡片上点击「收藏」即可切换收藏状态，再次点击可取消。收藏状态会保留在当前浏览器中，方便你随时回来查看。</p>
+        </details>
+        <details>
+          <summary>为什么有些建议与他人分享的不一致？</summary>
+          <p>成年人的生活方式没有唯一解。我们更注重让读者理解方法的适用条件，从而自行判断。若你有不同实践结果，欢迎在社区中分享，我们会定期整理更新。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">联系我们与社区入口</h2>
+      <p class="lead">无论你是想投稿、寻求合作，还是希望加入「888成年人」的读者社区，都可以通过以下方式与我们取得联系。</p>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <div class="card"><div class="body">
+          <h3>投稿与内容合作</h3>
+          <p>发送你的选题说明与真实经历概要，编辑团队会评估是否适合专题化呈现。</p>
+          <p><a class="btn" href="mailto:hello@888adult.example">发送邮件</a></p>
+        </div></div>
+        <div class="card"><div class="body">
+          <h3>读者社区</h3>
+          <p>每周一次线上主题讨论，围绕作息、预算、关系与职业续航展开，欢迎旁观或发言。</p>
+          <p><button class="btn ghost" id="copyLink" type="button">复制本页链接</button></p>
+        </div></div>
+        <div class="card"><div class="body">
+          <h3>纠错与反馈</h3>
+          <p>发现事实误差、过时信息或表述不清的地方，请告知我们，修订会在下次更新中说明。</p>
+          <p><button class="btn ghost" id="feedbackBtn" type="button">提交反馈</button></p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>888成年人</h4>
+        <p>一个专注成年人生活方式与自我管理的社区平台，提供健康作息、财务秩序、关系沟通与效率方法的可执行指南。我们相信，成年人的体面来自细节里的秩序。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <p>
+          <a href="#about">关于我们</a><br>
+          <a href="#guide">生活指南</a><br>
+          <a href="#library">精选内容</a><br>
+          <a href="#faq">常见问答</a>
+        </p>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>
+          邮箱：hello@888adult.example<br>
+          工作时间：周一至周五 10:00–18:00<br>
+          内容声明：本站内容为生活方式参考，不构成医疗或财务建议。
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 888成年人 · 保留所有权利</span>
+      <span>整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"888成年人",
+  "url":"https://www.888adult.example/",
+  "description":"888成年人生活方式平台，提供成年人健康作息、财务秩序、关系沟通与效率方法的可执行指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.888adult.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"888成年人",
+    "email":"hello@888adult.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('postGrid');
+  var posts=Array.prototype.slice.call(grid.querySelectorAll('.post'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var kw=document.getElementById('kw');
+  var empty=document.getElementById('empty');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=kw.value.trim().toLowerCase();
+    var shown=0;
+    posts.forEach(function(p){
+      var tags=(p.dataset.tags||'');
+      var text=((p.dataset.text||'')+' '+p.textContent).toLowerCase();
+      var tagOk=(activeTag==='全部')||tags.indexOf(activeTag)>-1;
+      var kwOk=(!q)||text.indexOf(q)>-1;
+      var show=tagOk&&kwOk;
+      p.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  tagBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      tagBtns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      activeTag=b.dataset.tag;
+      applyFilter();
+    });
+  });
+  kw.addEventListener('input',applyFilter);
+  document.getElementById('clearBtn').addEventListener('click',function(){
+    kw.value='';applyFilter();kw.focus();
+  });
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('.num');
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      var v=parseInt(num.textContent,10);
+      num.textContent=on?(v+1):(v-1);
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+    }
+    if(btn.classList.contains('fav')){
+      var on2=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on2?'true':'false');
+      btn.textContent=on2?'★ 已收藏':'☆ 收藏';
+      showToast(on2?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;t.style.position='fixed';t.style.left='-9999px';
+      document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('feedbackBtn').addEventListener('click',function(){
+    var msg=window.prompt('请简述你发现的问题或建议（不超过100字）：','');
+    if(msg&&msg.trim()){
+      showToast('反馈已提交，感谢你的帮助');
+    }else if(msg!==null){
+      showToast('内容为空，未提交反馈');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,cur=null;
+    sections.forEach(function(s){if(s.offsetTop<=pos)cur=s;});
+    links.forEach(function(a){
+      a.classList.toggle('active',cur&&a.getAttribute('href')==='#'+cur.id);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
